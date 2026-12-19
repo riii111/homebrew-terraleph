@@ -1,28 +1,28 @@
 class Terraleph < Formula
   desc "Review and apply Terraform or OpenTofu plans in your terminal"
   homepage "https://github.com/riii111/terraleph"
-  version "0.3.3"
+  version "0.3.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/riii111/terraleph/releases/download/v0.3.3/terraleph-aarch64-apple-darwin.tar.gz"
-      sha256 "513c343ae17728e71f1f1837d9a9c1008d6554be0fbd87c7dec531fe0e73f347"
+      url "https://github.com/riii111/terraleph/releases/download/v0.3.4/terraleph-aarch64-apple-darwin.tar.gz"
+      sha256 "dd28b491cd0763bc7306b513efda46dd2ae5f2b6cc26f269bd83d5b550956811"
     end
     on_intel do
-      url "https://github.com/riii111/terraleph/releases/download/v0.3.3/terraleph-x86_64-apple-darwin.tar.gz"
-      sha256 "fdec8038a6518c66a3363bf45806f19f4775b8eecd7ea753740caadd73782805"
+      url "https://github.com/riii111/terraleph/releases/download/v0.3.4/terraleph-x86_64-apple-darwin.tar.gz"
+      sha256 "aeb0e49c06f9ea646c3b5067e3f0e24cbd826da34e28b91e088c030c71309a62"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/riii111/terraleph/releases/download/v0.3.3/terraleph-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "49a12eaaa2efefde238f46deee59b4c6e03c9edc2a0cbf1ba28087e0b553e44f"
+      url "https://github.com/riii111/terraleph/releases/download/v0.3.4/terraleph-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "650ed16f8a0cc3e1840f3ea4ef24d93648202dba777b3b21e7f2d488a751e8e5"
     end
     on_intel do
-      url "https://github.com/riii111/terraleph/releases/download/v0.3.3/terraleph-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "322eda684904b7ac88eab302385d2fcd9d0124679ef7d6969c0a095e56df9288"
+      url "https://github.com/riii111/terraleph/releases/download/v0.3.4/terraleph-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ac931358761fa25ebc7cae6ce2dc2acd91307b27e5fa32039854db381e6c011c"
     end
   end
 
